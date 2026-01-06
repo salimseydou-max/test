@@ -1,0 +1,73 @@
+:root {
+  --bg: #0b1020;
+  --card: rgba(255, 255, 255, 0.06);
+  --text: rgba(255, 255, 255, 0.92);
+  --muted: rgba(255, 255, 255, 0.7);
+  --accent: #7c5cff;
+  --accent-hover: #6b4dff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica,
+    Arial, "Apple Color Emoji", "Segoe UI Emoji";
+  color: var(--text);
+  background: radial-gradient(1200px 600px at 20% 20%, #1a2755 0%, transparent 60%),
+    radial-gradient(900px 500px at 80% 50%, #2a1656 0%, transparent 55%),
+    var(--bg);
+  display: grid;
+  place-items: center;
+}
+
+.container {
+  width: min(560px, calc(100% - 32px));
+  padding: 32px;
+  border-radius: 16px;
+  background: var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 20px;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.button {
+  appearance: none;
+  border: 0;
+  cursor: pointer;
+  padding: 12px 18px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 650;
+  color: white;
+  background: linear-gradient(135deg, var(--accent), #ff4fd8);
+  box-shadow: 0 10px 30px rgba(124, 92, 255, 0.35);
+  transition: transform 120ms ease, filter 120ms ease;
+}
+
+.button:hover {
+  filter: brightness(1.02);
+  transform: translateY(-1px);
+}
+
+.button:active {
+  transform: translateY(0px);
+}
+
+.button:focus-visible {
+  outline: 3px solid rgba(124, 92, 255, 0.6);
+  outline-offset: 3px;
+}
